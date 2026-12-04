@@ -1,0 +1,7 @@
+Yeu_to,Ca_Sang,Ca_Trua,Ca_Chieu,Ca_Khac,Loai,Gioi_han
+Tong_quy_gio_tuan,1,1,1,1,<=,20
+Tran_Ca_Sang,1,0,0,0,<=,10
+Tran_Ca_Trua,0,1,0,0,<=,12
+Tran_Ca_Chieu,0,0,1,0,<=,15
+Moc_chuyen_an_thuong,2.5,3.0,2.2,1.5,>=,45
+Thu_nhap_rong_gio,65000,55000,60000,35000,MAX,0

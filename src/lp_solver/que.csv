@@ -1,0 +1,6 @@
+Yeu_to,Que_ong_vo,Bot_que,Vun_sao,Loai,Gioi_han
+Que_ong_vo_kg,2,0,0,<=,100
+Bot_que_kg,0,1,0,<=,100
+Vun_sao_kg,0,0,1,<=,300
+Thoi_gian_dong_goi_h,0.058,0.058,0.058,<=,82
+Loi_nhuan_tui,42000,32000,22000,MAX,0
