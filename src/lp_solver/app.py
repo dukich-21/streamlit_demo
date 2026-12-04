@@ -5,7 +5,7 @@ from pathlib import Path
 import pandas as pd
 import streamlit as st
 
-from lp_solver.lp_solver import giai_quy_hoach_tuyen_tinh
+from lp_solver.solver import giai_quy_hoach_tuyen_tinh
 
 
 CAU_HINH_CHE_DO = {
