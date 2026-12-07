@@ -1,8 +1,0 @@
-services:
-  lpsolver:
-    image: lpsolver
-    build:
-      context: .
-      dockerfile: ./Dockerfile
-    ports:
-      - 8501:8501
